@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# 원자료는 올리지 않음
+*.xlsx
+*.xls
+*.sav
+.DS_Store
